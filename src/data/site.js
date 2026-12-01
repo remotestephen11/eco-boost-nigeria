@@ -421,7 +421,7 @@ export const companyProfile = {
     },
     {
       label: 'Email',
-      value: 'ecoboostnigltd@gmail.com',
+      value: 'info@ecoboostng.com',
     },
     {
       label: 'Phone',
